@@ -8,4 +8,4 @@ A simple Python CLI application for tracking personal expenses.
 - Persistent storage using JSON
 
 ## How to Run
-python expense_tracker.py
+In terminal write python expense_tracker.py
